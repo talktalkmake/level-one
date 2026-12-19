@@ -8,6 +8,7 @@ const fs = require('fs'), path = require('path')
 const { marked } = require('./marked.min.js')
 const ROOT = path.join(__dirname, '..'), OUT = path.join(ROOT, 'docs')
 const DOMAIN = 'levelone.hartops.com', SITE = `https://${DOMAIN}`
+const HEADLINE = 'Back to Basics' // The big title on the homepage.
 const SIGNUP_URL = '' // Paste the Substack address here. The sign-up block stays hidden while this is empty.
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -77,7 +78,8 @@ const shell = ({ t, desc, url, cls = '', main }) => `<!doctype html>
 </head>
 <body class="${cls}">
 <a class="skip" href="#main">Skip to main content</a>
-<header class="site-header"><div><a class="wordmark" href="/">${esc(title)}</a><a class="by" href="https://hartops.com/"><img src="/assets/img/hart-ops-logo.svg" alt="Hart Ops" width="122" height="30"></a></div></header>
+<header class="site-header"><a class="by" href="https://hartops.com/"><img src="/assets/img/hart-ops-logo.svg" alt="Hart Ops" width="122" height="30"></a></header>
+<div class="course-name"><a class="wordmark" href="/">${esc(title)}</a></div>
 <main id="main">
 ${main}
 ${signup}
@@ -91,9 +93,9 @@ const item = p => `<li><a href="/${p.slug}/"><span class="n">${p.n || ''}</span>
 
 fs.rmSync(OUT, { recursive: true, force: true })
 fs.cpSync(path.join(ROOT, 'src', 'assets'), path.join(OUT, 'assets'), { recursive: true })
-write('CNAME', DOMAIN + '\n'); write('.nojekyll', '')
+write('CNAME', DOMAIN); write('.nojekyll', '')
 write('index.html', shell({ t: `${title}: A Course for Project Managers`, desc: tagline, url: '/', cls: 'home', main: `
-<section class="band white"><div class="wrap"><h1>${esc(title)}</h1><p class="lede">${esc(tagline)}</p><a class="btn" href="/${modules[0].slug}/">Start with Module 1</a></div></section>
+<section class="band white"><div class="wrap"><h1>${esc(HEADLINE)}</h1><p class="lede">${esc(tagline)}</p><a class="btn" href="/${modules[0].slug}/">Start with Module 1</a></div></section>
 <section class="band"><div class="wrap prose"><h2>Why This Course Exists</h2>${render(why)}</div></section>
 <section class="band butter"><div class="wrap prose"><h2>Who This Is For</h2>${render(who)}</div></section>
 <section class="band white"><div class="wrap"><h2 style="margin-top:0">The Course</h2><ol class="contents">${pages.map(item).join('\n')}</ol></div></section>` }))
