@@ -4,29 +4,29 @@
 
 ## Why This Course Exists
 
-Nobody taught you this. You were probably given a login, a list of projects, and somebody else's half-finished timeline. You worked out the rest by watching people who had never been taught either. If you've ever felt you were missing something everyone else knew, you probably weren't. They were guessing too.
+Nobody prepared you properly for being a project manager. You were probably given a login, a list of projects, and somebody else's half-finished timeline. You worked out the rest by watching people who had never been taught either. If you've ever felt you were missing something everyone else knew, you probably weren't. They were guessing too.
 
 There's a second thing people should have told you: **how much depends on you.**
 
-A professional services company earns its living one project at a time. If projects finish on time and make money, the company can pay people properly, fix its mistakes, and choose its clients. If they don't, no amount of selling makes up for it for long. Owners and salespeople make the promises. Designers, developers, and producers do the work. You're the person who sees the promise, the work, the client, and the money all at once, every day.
+A professional services company earns its living one project at a time. They are (or should be) project-based companies. If projects finish on time and make money, the company can continue to grow, fix its mistakes, and choose its clients. If they don't, no amount of selling more work saves them, they chase their own tails and run out of cash. Owners and salespeople make the promises. Designers, developers, and producers do the work. You're the person who sees the promise, the work, the client, and the money all at once, every day.
 
-That doesn't mean everything is your fault, or that you have to save the company. You didn't set the price, and you can't do everyone's job. It does mean that your judgment is worth a great deal, and that the company is healthier when you use it.
+That doesn't mean everything depends on you, or that you have to save the company. You didn't set the price, and you can't do everyone's job. It does mean that your judgment is worth a great deal, and that no company can succeed without good managers of projects. 
 
-So each module teaches two things: how to do a part of the job, and why the company needs it done well.
+Each module teaches two things: how to do a part of the job, and why the company needs it done well.
 
 ## Who This Is For
 
-You manage projects at a small professional services company. You may have been treated as the person who takes the notes, books the meetings, and sends the email. This course covers the rest of the job: managing the promises, the people, and the money on a project so that it wins on its own terms.
+You manage projects at a small professional services company. You may have been treated as the person who takes the notes, books the meetings, and sends the email. This course covers the rest of the job: managing the promises, the people, and the money on a project so that every project can avoid being a losing one. 
 
 You're here on your own account, not because your employer sent you. You might be running projects now, or trying to get your first job doing it. Either way, you can finish every module without anyone's permission, and the skills are yours to keep.
 
 By the end you will be able to:
 
 - Explain what your role contributes to the health of the company, and show it with numbers
-- Tell everyone on a project the same truth, including when it's bad
-- Run a daily rhythm that catches small delays before they become big ones
+- Tell everyone on a project the same truth, including (especially) when it's bad
+- Run a daily rhythm that catches small problems before they become big ones
 - Get a team from open exploration to a firm commitment, and protect that commitment
-- Read a budget, build one, and see how your project shows up in the company's P&L
+- Read a budget, build one, and see how your project shows up in the company's profit and loss statement (P&L)
 - Know whether your project is making money, and act while there's still time to change the answer
 - Find out what a client needs before agreeing to what they asked for
 - Make decisions without waiting for your boss, and explain them afterwards
