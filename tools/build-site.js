@@ -95,10 +95,10 @@ fs.rmSync(OUT, { recursive: true, force: true })
 fs.cpSync(path.join(ROOT, 'src', 'assets'), path.join(OUT, 'assets'), { recursive: true })
 write('CNAME', DOMAIN); write('.nojekyll', '')
 write('index.html', shell({ t: `${title}: A Course for Project Managers`, desc: tagline, url: '/', cls: 'home', main: `
-<section class="band white"><div class="wrap"><h1>${esc(HEADLINE)}</h1><p class="lede">${esc(tagline)}</p><a class="btn" href="/${modules[0].slug}/">Start with Module 1</a></div></section>
+<section class="band white"><div class="wrap"><h1>${esc(HEADLINE)}</h1><p class="lede">${esc(tagline)}</p></div></section>
 <section class="band"><div class="wrap prose"><h2>Why This Course Exists</h2>${render(why)}</div></section>
 <section class="band butter"><div class="wrap prose"><h2>Who This Is For</h2>${render(who)}</div></section>
-<section class="band white"><div class="wrap"><h2 style="margin-top:0">The Course</h2><ol class="contents">${pages.map(item).join('\n')}</ol></div></section>` }))
+<section class="band white"><div class="wrap"><h2 style="margin-top:0">The Course</h2><ol class="contents">${pages.map(item).join('\n')}</ol><a class="btn" href="/${modules[0].slug}/">Start with Module 1</a></div></section>` }))
 pages.forEach((p, i) => {
   const prev = pages[i - 1], next = pages[i + 1]
   const crumb = p.n ? `Module ${p.n} of ${modules.length}` : 'The course'

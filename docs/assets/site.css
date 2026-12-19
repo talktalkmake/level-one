@@ -40,7 +40,7 @@ th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bott
 .btn{display:inline-block;position:relative;isolation:isolate;background:var(--canary);color:var(--ink);font-family:var(--meta);font-weight:500;font-size:1rem;line-height:1.5;letter-spacing:2px;text-transform:uppercase;padding:.7em 1.6em;border-radius:999px;text-decoration:none}
 .btn::before{content:'';position:absolute;inset:5px 5px -5px -5px;padding:2px;border-radius:inherit;background:linear-gradient(45deg,var(--ink) var(--btn-fill),transparent var(--btn-fill));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;transition:--btn-fill .2s ease-out}
 .btn:hover::before,.btn:focus-visible::before{--btn-fill:100%}
-.lede+.btn{margin-top:1.75rem}
+.contents+.btn{margin-top:2.5rem}
 .pager{display:flex;justify-content:space-between;gap:1.5rem;border-top:1px solid var(--line);padding-top:1.5rem;margin-top:3.5rem}
 .pager a{font-family:var(--heading);font-size:1.25rem;line-height:1.25;max-width:48%}.pager span{display:block;color:var(--ink);margin-bottom:.2rem}.pager .next{text-align:right;margin-left:auto}
 .site-footer{padding:2rem 1.5rem;border-top:1px solid var(--line)}.site-footer div{max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
