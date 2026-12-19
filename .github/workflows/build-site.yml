@@ -1,0 +1,34 @@
+name: Build site
+
+# Rebuilds docs/ when the curriculum or the build changes on main.
+# The commit it pushes only touches docs/, so it doesn't trigger itself.
+on:
+  push:
+    branches: [main]
+    paths: ['pm-curriculum.md', 'src/**', 'tools/**']
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/build-site.js
+      - name: Commit the built site
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet && exit 0
+          git commit -m "Build site"
+          git push
