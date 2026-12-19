@@ -1,13 +1,28 @@
 # Level One
 
+*Everything you should have been taught about managing projects, but never were.*
+
+## Why This Course Exists
+
+Nobody taught you this. You were probably given a login, a list of projects, and somebody else's half-finished timeline. You worked out the rest by watching people who had never been taught either. If you've ever felt you were missing something everyone else knew, you probably weren't. They were guessing too.
+
+There's a second thing people should have told you: **how much depends on you.**
+
+A professional services company earns its living one project at a time. If projects finish on time and make money, the company can pay people properly, fix its mistakes, and choose its clients. If they don't, no amount of selling makes up for it for long. Owners and salespeople make the promises. Designers, developers, and producers do the work. You're the person who sees the promise, the work, the client, and the money all at once, every day.
+
+That doesn't mean everything is your fault, or that you have to save the company. You didn't set the price, and you can't do everyone's job. It does mean that your judgment is worth a great deal, and that the company is healthier when you use it.
+
+So each module teaches two things: how to do a part of the job, and why the company needs it done well.
+
 ## Who This Is For
 
-You manage projects at a small professional services company. You may have been treated as the person who takes the notes, books the meetings, and sends the email. This course is about the rest of the job: managing the promises, the people, and the money on a project so that it wins on its own terms.
+You manage projects at a small professional services company. You may have been treated as the person who takes the notes, books the meetings, and sends the email. This course covers the rest of the job: managing the promises, the people, and the money on a project so that it wins on its own terms.
 
 You're here on your own account, not because your employer sent you. You might be running projects now, or trying to get your first job doing it. Either way, you can finish every module without anyone's permission, and the skills are yours to keep.
 
 By the end you will be able to:
 
+- Explain what your role contributes to the health of the company, and show it with numbers
 - Tell everyone on a project the same truth, including when it's bad
 - Run a daily rhythm that catches small delays before they become big ones
 - Get a team from open exploration to a firm commitment, and protect that commitment
@@ -62,9 +77,11 @@ That includes the owner. When the owner is acting as account manager on your pro
 
 You are not the team's parent or therapist, or the place where everyone leaves their problems. You're also not expected to give 110%. The deal is 100% while you're at work, and then you go home.
 
+**Why the company needs this.** Work passed along without judgment leaves the owner making every decision, and a company can only grow as far as one person's attention stretches. When you manage the project, the owner can stop. And when projects land well, clients come back, the team gets to be proud of its work, and there's money to pay for the next good idea.
+
 **Practice.** List everything you did on your project last week. Mark each item *managed* (you made or shaped a decision) or *relayed* (you passed something along). In pairs, pick two relayed items and work out what managing them would have looked like.
 
-**On your project.** Write one page: what this project must achieve, who can derail it, what you can decide alone, and what you can't. If you have a boss, compare your page with how they see it.
+**On your project.** Write one page: what this project must achieve, who can derail it, what you can decide alone, what you can't, and what it would mean for the company if the project went badly. If you have a boss, compare your page with how they see it.
 
 **Without a live project:** write the page for the practice project, and mark what you'd need to ask in your first week.
 
@@ -83,6 +100,8 @@ You are not the team's parent or therapist, or the place where everyone leaves t
 It also finds mistakes early. Many delays begin as a small assumption nobody said out loud, and a paraphrase says it out loud. And it slows down a heated conversation, which matters because angry people make bad decisions.
 
 Paraphrasing isn't agreeing. "You expected the new page this week, and finding out today has put you in a difficult spot with your director" commits you to nothing, and it lets the client stop arguing their case.
+
+**Why the company needs this.** Misunderstandings are paid for in rework, and rework comes out of profit. Feeling ignored is also a reason for clients and colleagues to leave, and both are expensive to replace. One good summary at the right moment can save a week of work or a relationship.
 
 **Practice.** In threes: one person spends two minutes on a real frustration, one listens and then paraphrases in two sentences, one observes. The speaker answers only "yes, that's it" or "not quite." Repeat until it's yes, then rotate.
 
@@ -111,6 +130,8 @@ This matters most when the news is bad. The earlier people hear it, the more cho
 3. What we're doing about it, including plan B
 4. When you'll hear from me next
 
+**Why the company needs this.** An owner can only act on what they know. If you soften the news, decisions about hiring, cash, and clients get made on a false picture. Clients can forgive a delay. It's much harder to forgive finding out that you knew.
+
 **Practice.** Take a delay you've lived through. Write the message you sent to the team, the client, and your boss. Compare them and circle every difference in substance. Then write one version of the truth you could have sent to all three.
 
 **On your project.** Find the piece of news you've been holding back or softening. Deliver it this week using the four parts.
@@ -136,6 +157,8 @@ Both happen at the same time every day. They're commitments to yourself, your te
 
 The Bookend replaces surveillance. Because you know what to expect by the end of the day, you don't need to chase anyone at two in the afternoon. It only works if a missed commitment can be said plainly. If people get punished for "not done," you'll start hearing "nearly done."
 
+**Why the company needs this.** A late project costs more than its own overrun. The people on it can't start the next one, so that slips too, and the invoices slip with it. Finishing on time is one of the most valuable things a project manager does, and it's won or lost a day at a time.
+
 **Practice.** Rewrite vague commitments until anyone could tell whether they happened. "Work on the homepage" becomes "homepage mobile layout ready for Sam to review by 4pm." Then run a ten-minute mock Bookend with one person who rambles, one who is vague, and one who is blocked.
 
 **On your project.** Run both meetings every day this week. Record how many commitments were made and how many were kept. Look for the pattern in the misses, not for a person to blame.
@@ -159,6 +182,8 @@ Projects get expensive when nobody knows which mode they're in. The team is buil
 When a change arrives after the decision, don't refuse it by reflex and don't absorb it in silence. Name the trade: "We can do that. It moves launch by a week and adds to the fee, or it replaces the events page. Which would you prefer?"
 
 Use the same honesty about urgency. Every task is important, or we wouldn't be doing it. Not every task is urgent. If you call everything urgent, the word stops working.
+
+**Why the company needs this.** Work given away for free still has to be paid for, and the company is the one paying. A clear decision protects the profit, the team's evenings, and the client's launch date. It also shows the client that your company knows what it's doing.
 
 **Practice.** One person plays a likeable client with a "tiny" change. The other paraphrases the request, names the trade, and gets a decision. Then swap. Afterwards, take a real task list and mark only what genuinely can't wait until tomorrow.
 
@@ -205,6 +230,8 @@ If the bottom comes out higher than the top, you've learned something valuable b
 
 Watch for generosity nobody is paying for. People who love their craft will add better equipment, another version, or an extra round because it improves the work. Sometimes that's worth doing. It should be a decision with a cost attached, not something you find out about at the end.
 
+**Why the company needs this.** Companies decide who to hire, and what they can afford to pay, based on what they expect projects to cost. If budgets are guesses, those decisions are guesses too. Every honest budget you build makes the next price, and the next hire, a safer bet.
+
 **Practice.** In pairs, take a budget with the project management line missing and too few hours for reviews. Find the gaps using the five questions. Then rebuild it without raising the fee, and explain what you traded.
 
 **On your project.** Rebuild your project's budget from scratch with the people doing the work, without looking at the original. Compare the two and write down the three biggest differences.
@@ -246,6 +273,8 @@ You have real levers: what's included, the order of the work, who does it, when 
 
 You may also inherit a project that was sold below target. Work out the LER on day one and say so on day one, so nobody mistakes a pricing problem for a delivery problem.
 
+**Why the company needs this.** The owner usually finds out whether a project made money after it's over, when nothing can be done. You can know halfway through. That makes you the company's early warning, and few people are in a position to do it.
+
 **Practice.** Work through the example, then try three responses to the 2.25 forecast: move work to a different Level, reduce what's included, or charge for a change. Calculate each, and say what each does to the client, the team, and the quality of the work.
 
 **On your project.** Calculate your LER to date and your forecast at completion. Write three sentences: the number, the reason, and what you recommend. If you have a boss who'd welcome them, send them.
@@ -262,7 +291,7 @@ You may also inherit a project that was sold below target. Work out the LER on d
 
 **The question:** How does my project affect the company?
 
-**The idea.** A P&L, or profit and loss statement, shows what the company earned and what it spent over a period, such as a month or a year. You don't need to be an accountant. You need to be able to find your project's fingerprints on it.
+**The idea.** A P&L, or profit and loss statement, shows what the company earned and what it spent over a period, such as a month or a year. You don't need to be an accountant. You need to be able to find your project's fingerprints on it. This is the module that puts numbers on why your role matters.
 
 Here's a year at an invented company:
 
@@ -278,7 +307,7 @@ Here's a year at an invented company:
 
 Gross profit divided by delivery labor is 3. It's the same LER you calculated for your project, now for the whole company. Some companies subtract delivery labor *before* gross profit, so ask how yours does it before you compare numbers.
 
-Now look at what a project can do. In Module 7, the project was heading for $6,000 more labor than planned. That sounds small next to a million dollars of revenue. If ten projects do it, $60,000 is gone, and that's a third of the year's profit.
+Now look at what project managers can do. In Module 7, the project was heading for $6,000 more labor than planned. That sounds small next to a million dollars of revenue. If ten projects do it, $60,000 is gone, and that's a third of the year's profit. Spot those overruns early enough to fix them, and you've protected that money without selling a single new project.
 
 Two things a P&L won't tell you:
 
@@ -323,6 +352,8 @@ Each option moves the client closer to where they want to be. None of them promi
 
 This is different from a change to work already agreed. For that, name the trade as you did in Module 5. Use a diagnosis when the request points to a new need.
 
+**Why the company needs this.** A company that only takes orders is easy to replace, because someone else will always take the order for less. Clients stay with people who understand where they're trying to go. You speak to the client more than almost anyone, so you'll often be the first to hear it.
+
 **Practice.** One person plays a client who wants "a quick video" and has a number in mind. The other can't mention a solution for ten minutes. Finish with a one-sentence diagnosis the client agrees with, then sketch three options together.
 
 **On your project.** Ask your client the three-year question, after checking with whoever manages the relationship. Write down the goal, the gap, and three options. Share them internally before anything goes to the client.
@@ -352,6 +383,8 @@ Golden rules are short and specific to your company. One company might say "proj
 
 When you aren't sure whether a decision is yours, say what you intend to do and when: "I plan to move testing to Thursday so the launch date holds. I'll go ahead at noon unless you see a problem." If it would break a golden rule, ask and wait for an answer.
 
+**Why the company needs this.** If every decision waits for the owner, the company stops whenever they're busy, ill, or on vacation. Every sound decision made without them makes it stronger. That's good for the people who work there, and it's what lets an owner trust you with more.
+
 **Practice.** Take a task you recently delegated step by step. Rewrite it using the four parts. Your partner then invents a surprise that ruins the plan. Could someone still make a good decision using only your brief?
 
 **On your project.** Write down your project's golden rules, five at most. If nobody has ever stated them, write what you think they are and ask your boss whether you're right. Then hand over one piece of work using a four-part brief, and don't check on it outside the Bookend.
@@ -380,6 +413,8 @@ Start with "I missed this," and leave out the search for a culprit. Time spent d
 
 Over time, you'll start to recognize situations before they fully arrive. That instinct is judgment, and you build it by noticing what happened, predicting what comes next, and checking whether you were right. Software can follow the rules. Knowing what to do when the rules stop fitting is the part of the job that makes you hard to replace.
 
+**Why the company needs this.** A company that hides its mistakes pays for them again and again. One that talks about them gets better at its work every year, and that's hard for a competitor to copy. You're there when things go wrong, so you have a lot of influence over which kind of company it is.
+
 **Practice.** Bring one mistake from a project or a past job, with the names removed. The group decides which type it was and what should change. Then, as a group, list the situations you all keep meeting, such as the client who goes quiet before a big decision. For each, write the early sign, what usually follows, and the best first move.
 
 **On your project.** Start a pattern log with one line per entry: what I noticed, what I think happens next, what actually happened. Make three predictions this week.
@@ -400,7 +435,7 @@ In a final session, take 15 minutes to present your project to the group. Use yo
 
 1. Where it stands, in one set of books
 2. The budget you rebuilt, the forecast LER, and what you did to change it
-3. What the result would mean for a company's P&L
+3. What the result would mean for a company's P&L, and which part of it was down to you
 4. Commitments made and kept in your Bookends, and what the misses had in common
 5. The client's goal, in your words, and what you'd suggest next
 6. One decision you made without asking, and the intent behind it
