@@ -311,7 +311,7 @@ Here's a year at an invented company:
 | Overhead | −$170,000 | Rent, software, insurance |
 | **Profit** | **$180,000** | What's left, before tax |
 
-Gross profit divided by delivery labor is 3. It's the same LER you calculated for your project, now for the whole company. The target is different: 5 for a project, and 3 for the company. Not all projects are billed, and not all people are billable, but the company pays for all of them. If every billed project here hit 5, those projects would account for $180,000 of the delivery labor. The other $120,000 would be time no client pays for. Your project's LER also leaves out other salaries and overhead, which the company still has to cover. Some companies subtract delivery labor *before* gross profit, so ask how yours does it before you compare numbers.
+Gross profit divided by delivery labor is 3. It's the same LER you calculated for your project, now for the whole company. The target is different: 5 for a project, and 3 for the company. The company also pays its delivery people for time no client is billed for. If a quarter of their pay goes to that time, billed projects have to finish at 4 for the company to reach 3. Projects run over, so aim for 5. Some companies subtract delivery labor *before* gross profit, so ask how yours does it before you compare numbers.
 
 Now look at what project managers can do. In Module 7, the project was heading for $6,000 more labor than planned. That sounds small next to a million dollars of revenue. If ten projects do it, $60,000 is gone, and that's a third of the year's profit. Spot those overruns early enough to fix them, and you've protected that money without selling a single new project.
 
