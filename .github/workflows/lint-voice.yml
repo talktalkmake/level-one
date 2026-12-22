@@ -1,0 +1,21 @@
+name: Check the voice
+
+# Checks only the lines a pull request changes in the curriculum.
+on:
+  pull_request:
+    paths: ['pm-curriculum.md']
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/lint-voice.js --course --changed=origin/${{ github.base_ref }} pm-curriculum.md

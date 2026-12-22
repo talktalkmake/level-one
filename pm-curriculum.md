@@ -54,16 +54,22 @@ Nobody is graded on what they say they believe. Each module ends with behaviors 
 
 Write down what you know today about the project you'll be using:
 
-1. **The numbers.** What is the client paying? What does an hour of each person's time cost the company?
-2. **The target.** Is there a profit or efficiency target for the project? This course uses a Labor Efficiency Ratio of 3.
+1. **The numbers.** What is the client paying? What does an hour of each person's time cost the company? If you know someone's salary, divide it by 2,080, the paid hours in a year. If you don't, leave it blank.
+2. **The target.** Is there a profit or efficiency target for the project? This course uses a Labor Efficiency Ratio (LER) of 5 for a project: five dollars of gross profit, which is the fee minus outside costs, for every dollar of labor. The company as a whole aims for 3. A company can make a profit at 2.4. The trouble with settling for 2.4 is that you'll accept 1.8 when it comes.
 3. **The golden rules.** What must never happen without someone more senior agreeing to it?
 4. **The room to decide.** What can you settle on your own?
 
-Blanks are normal. They show you what you've been asked to manage without being told.
+Blanks are normal. They show you what you've been asked to manage without being told. Embarrassment stops most people from asking about them, so ask anyway, and ask the questions an owner would:
 
-**If you have a boss,** ask about one or two of the blanks. Try: "I'm working on getting better at managing the economics of my projects. Could you show me how the budget for this one was put together?" Some will be delighted. If yours says no, use the practice project for the money modules and carry on.
+- Is this type of work profitable?
+- Can we use a more affordable resource here?
+- How can we improve the cash flow for this project?
 
-**If you're looking for work,** turn the blanks into interview questions. "How does a project manager here know whether a project is making money?" will tell you a lot about the job, and about you.
+Many companies don't look at their numbers project by project. Even a basic grasp of them will stand out.
+
+**If you have a boss,** ask about one or two of the blanks. Try: "I'm working on getting better at managing the economics of my projects. Could you show me how the budget for this one was put together?" Some will be delighted. Others will tell you to just keep the client happy. Don't argue. Try: "It sounds like you want me to focus on keeping the client happy and managing their expectations. I can do that. At my next review, I'd like to talk about understanding the economics of our projects, so I can manage more of this without stopping you for answers." Their opinion of you will change over time, a little each day. Until it does, use the practice project for the money modules and carry on.
+
+**If you're looking for work,** turn the blanks into interview questions. "How does a project manager here know whether a project is making money?" will tell you a lot about the job, and about you. You're interviewing them as much as they're interviewing you. If the owner assures you that no project manager there will ever see the numbers, look elsewhere. When you have two offers, choose the one you'll learn more from, and let pay break a tie.
 
 ---
 
@@ -213,7 +219,7 @@ Use the same honesty about urgency. Every task is important, or we wouldn't be d
 
 **Building one.** Start at both ends. From the top, work out what you can afford. From the bottom, list the work and estimate it with the people who will do it. Then compare the two.
 
-Here's a $60,000 project with $6,000 of outside costs. That leaves $54,000. The target is to bring in three times what the labor costs, so there's $18,000 to spend on labor.
+Here's a $100,000 project with $10,000 of outside costs. That leaves $90,000. The target is to bring in five times what the labor costs, so there's $18,000 to spend on labor.
 
 | Work | Level | Hours | Cost per hour | Labor cost |
 |---|---|---|---|---|
@@ -260,14 +266,14 @@ Outside costs are things you buy for the project, such as licenses or stock phot
 
 | | |
 |---|---|
-| Project fee | $60,000 |
-| Outside costs | $6,000 |
-| Left to work with | $54,000 |
-| Labor budget at a target LER of 3 | $18,000 |
+| Project fee | $100,000 |
+| Outside costs | $10,000 |
+| Left to work with | $90,000 |
+| Labor budget at a target LER of 5 | $18,000 |
 
-Halfway through the work, you've spent $12,000 on labor. That's under $18,000, so it looks fine. But if the second half costs what the first half did, you'll finish at $24,000, an LER of 2.25. Compare what you've spent with how much of the *work* is done, not with how much time has passed.
+Halfway through the work, you've spent $12,000 on labor. That's under $18,000, so it looks fine. But if the second half costs what the first half did, you'll finish at $24,000, an LER of 3.75. Compare what you've spent with how much of the *work* is done, not with how much time has passed.
 
-Now price the "one last change." Twenty hours at a labor cost of $50 an hour is $1,000. To keep the project at 3, it needs to bring in $3,000. Doing it for free takes that forecast from 2.25 to 2.16.
+Now price the "one last change." Twenty hours at a labor cost of $50 an hour is $1,000. To keep the project at 5, it needs to bring in $5,000. Doing it for free takes that forecast from 3.75 to 3.6.
 
 You have real levers: what's included, the order of the work, who does it, when play ends, and when you raise a flag. Cutting corners or asking people to hide their hours isn't a lever. A false timesheet is a second set of books, and it guarantees the next estimate will be wrong too.
 
@@ -275,7 +281,7 @@ You may also inherit a project that was sold below target. Work out the LER on d
 
 **Why the company needs this.** The owner usually finds out whether a project made money after it's over, when nothing can be done. You can know halfway through. That makes you the company's early warning, and few people are in a position to do it.
 
-**Practice.** Work through the example, then try three responses to the 2.25 forecast: move work to a different Level, reduce what's included, or charge for a change. Calculate each, and say what each does to the client, the team, and the quality of the work.
+**Practice.** Work through the example, then try three responses to the 3.75 forecast: move work to a different Level, reduce what's included, or charge for a change. Calculate each, and say what each does to the client, the team, and the quality of the work.
 
 **On your project.** Calculate your LER to date and your forecast at completion. Write three sentences: the number, the reason, and what you recommend. If you have a boss who'd welcome them, send them.
 
@@ -305,7 +311,7 @@ Here's a year at an invented company:
 | Overhead | −$170,000 | Rent, software, insurance |
 | **Profit** | **$180,000** | What's left, before tax |
 
-Gross profit divided by delivery labor is 3. It's the same LER you calculated for your project, now for the whole company. Some companies subtract delivery labor *before* gross profit, so ask how yours does it before you compare numbers.
+Gross profit divided by delivery labor is 3. It's the same LER you calculated for your project, now for the whole company. The target is different: 5 for a project, and 3 for the company. The company also pays its delivery people for time no client is billed for. If a quarter of their pay goes to that time, billed projects have to finish at 4 for the company to reach 3. Projects run over, so aim for 5. Some companies subtract delivery labor *before* gross profit, so ask how yours does it before you compare numbers.
 
 Now look at what project managers can do. In Module 7, the project was heading for $6,000 more labor than planned. That sounds small next to a million dollars of revenue. If ten projects do it, $60,000 is gone, and that's a third of the year's profit. Spot those overruns early enough to fix them, and you've protected that money without selling a single new project.
 
@@ -463,7 +469,7 @@ If you have a job, ask what the next Level requires and what it pays. If you're 
 
 Everything here is invented. Use it whenever you don't have a live project or can't see the numbers.
 
-**The job.** Harbor Physio runs four physiotherapy clinics. It has hired your agency to redesign its website in twelve weeks for a fixed fee of $45,000. Outside costs are $4,500 for photography and licenses. Your agency's target LER is 3.
+**The job.** Harbor Physio runs four physiotherapy clinics. It has hired your agency to redesign its website in twelve weeks for a fixed fee of $75,000. Outside costs are $7,500 for photography and licenses. Your agency's target LER for a project is 5.
 
 **The people**
 
@@ -493,9 +499,9 @@ Everything here is invented. Use it whenever you don't have a live project or ca
 
 Try the assignments before you read this.
 
-- **The labor budget:** $45,000 − $4,500 leaves $40,500. Divided by 3, that's $13,500.
+- **The labor budget:** $75,000 − $7,500 leaves $67,500. Divided by 5, that's $13,500.
 - **What's missing:** project management, reviews and fixes, and anything held back for surprises. One reasonable rebuild adds 45 hours of project management at $45 ($2,025) and 20 hours of reviews at $60 ($1,200). The total is $13,125, which leaves only $375 for surprises. That's worth raising on day one.
-- **The week six forecast:** $9,350 ÷ 55% is $17,000 of labor by the end. $40,500 ÷ $17,000 is an LER of 2.38.
-- **The online booking request:** 40 hours at $45 is $1,800 of labor. To hold an LER of 3, it needs to bring in $5,400.
+- **The week six forecast:** $9,350 ÷ 55% is $17,000 of labor by the end. $67,500 ÷ $17,000 is an LER of 3.97.
+- **The online booking request:** 40 hours at $45 is $1,800 of labor. To hold an LER of 5, it needs to bring in $9,000.
 
 There's no single right answer to the messages, the decision record, the brief, or the options. Compare yours with a coursemate's and argue about the differences.
