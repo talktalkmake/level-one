@@ -54,16 +54,22 @@ Nobody is graded on what they say they believe. Each module ends with behaviors 
 
 Write down what you know today about the project you'll be using:
 
-1. **The numbers.** What is the client paying? What does an hour of each person's time cost the company?
-2. **The target.** Is there a profit or efficiency target for the project? This course uses a Labor Efficiency Ratio of 3.
+1. **The numbers.** What is the client paying? What does an hour of each person's time cost the company? If you know someone's salary, divide it by 2,080, the paid hours in a year. If you don't, leave it blank.
+2. **The target.** Is there a profit or efficiency target for the project? This course uses a Labor Efficiency Ratio (LER) of 3: three dollars of gross profit for every dollar of labor that goes into the work. A company can make a profit at 2.4. The trouble with settling for 2.4 is that you'll accept 1.8 when it comes.
 3. **The golden rules.** What must never happen without someone more senior agreeing to it?
 4. **The room to decide.** What can you settle on your own?
 
-Blanks are normal. They show you what you've been asked to manage without being told.
+Blanks are normal. They show you what you've been asked to manage without being told. Embarrassment stops most people from asking about them, so ask anyway, and ask the questions an owner would:
 
-**If you have a boss,** ask about one or two of the blanks. Try: "I'm working on getting better at managing the economics of my projects. Could you show me how the budget for this one was put together?" Some will be delighted. If yours says no, use the practice project for the money modules and carry on.
+- Is this type of work profitable?
+- Can we use a more affordable resource here?
+- How can we improve the cash flow for this project?
 
-**If you're looking for work,** turn the blanks into interview questions. "How does a project manager here know whether a project is making money?" will tell you a lot about the job, and about you.
+Many companies don't look at their numbers project by project. Even a basic grasp of them will stand out.
+
+**If you have a boss,** ask about one or two of the blanks. Try: "I'm working on getting better at managing the economics of my projects. Could you show me how the budget for this one was put together?" Some will be delighted. Others will tell you to just keep the client happy. Don't argue. Try: "It sounds like you want me to focus on keeping the client happy and managing their expectations. I can do that. At my next review, I'd like to talk about understanding the economics of our projects, so I can manage more of this without stopping you for answers." Their opinion of you will change over time, a little each day. Until it does, use the practice project for the money modules and carry on.
+
+**If you're looking for work,** turn the blanks into interview questions. "How does a project manager here know whether a project is making money?" will tell you a lot about the job, and about you. You're interviewing them as much as they're interviewing you. If the owner assures you that no project manager there will ever see the numbers, look elsewhere. When you have two offers, choose the one you'll learn more from, and let pay break a tie.
 
 ---
 
