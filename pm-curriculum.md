@@ -311,7 +311,7 @@ Here's a year at an invented company:
 | Overhead | −$170,000 | Rent, software, insurance |
 | **Profit** | **$180,000** | What's left, before tax |
 
-Gross profit divided by delivery labor is 3. It's the same LER you calculated for your project, now for the whole company. The target is different: 5 for a project, and 3 for the company. Some companies subtract delivery labor *before* gross profit, so ask how yours does it before you compare numbers.
+Gross profit divided by delivery labor is 3. It's the same LER you calculated for your project, now for the whole company. The target is different: 5 for a project, and 3 for the company. Your project's LER leaves out other salaries and overhead. The company's P&L has to cover both, so a project aims higher. Some companies subtract delivery labor *before* gross profit, so ask how yours does it before you compare numbers.
 
 Now look at what project managers can do. In Module 7, the project was heading for $6,000 more labor than planned. That sounds small next to a million dollars of revenue. If ten projects do it, $60,000 is gone, and that's a third of the year's profit. Spot those overruns early enough to fix them, and you've protected that money without selling a single new project.
 
